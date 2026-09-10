@@ -1,16 +1,28 @@
-# 个人站点 Wiki
+# 字体与本地预览
 
-本 Wiki 提供本项目的使用说明，按任务场景拆分：
+## 字体策略
 
-- [快速上线](快速上线)
-- [站点个性化配置](站点个性化配置)
-- [日常写作指南](日常写作指南)
-- [字体与本地预览](字体与本地预览)
-- [注意事项](注意事项)
+- 西文正文：Source Serif 4
+- 中文正文：系统宋体（Mac 上通常为 Songti SC）
 
----
+如果 Windows 下宋体显示偏细，可将 `_config.yml` 中：
 
-## 项目简介
+```yaml
+typeface: serif
+```
 
-Jekyll 静态站点，使用 GitHub Pages 原生构建，不需要额外配置 GitHub Actions。
-推送即发布，无后端、无第三方追踪脚本。
+改为 `sans`，中文将切换到黑体（苹方 / 思源黑体 / 微软雅黑）。
+
+## 本地预览（可选）
+
+不进行本地预览也可直接推送到 GitHub 查看效果。
+
+如需本地运行：
+
+```bash
+gem install bundler
+bundle install
+bundle exec jekyll serve
+```
+
+访问：`http://localhost:4000`
